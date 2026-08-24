@@ -1,4 +1,4 @@
-# rag_codebase
+# github_rag
 
 A command-line RAG pipeline for asking questions about a local code repository. It walks the repo, splits files into line-ranged chunks, embeds them, and searches with FAISS. Answers come back with `[file:LINE]` citations that are checked against the retrieved context before you see them.
 
